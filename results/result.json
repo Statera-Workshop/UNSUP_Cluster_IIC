@@ -1,0 +1,17 @@
+{
+ "name": "unsb_iic",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, NMI above random assignment + 0.05",
+ "metric": "NMI",
+ "value": 0.3326,
+ "chance": 0.0058,
+ "first10_loss": -0.60035,
+ "last10_loss": -1.47999,
+ "gpu_h": 0.047,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:03",
+ "notes": "IIC (Ji et al. 2019): CNN with a 36-way softmax head, maximise mutual information between the cluster assignments of a crop and its augmented view (joint distribution symmetrised), lambda 1; ACC 0.134, 8 clusters used; seed 777"
+}
